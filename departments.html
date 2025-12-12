@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Departments — Sunrise Public School</title>
+
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#fff; --accent:#1f6feb; --accent2:#155ecb;
+      --muted:#5b6b7a; --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial;background:var(--bg);color:#0b1a2b}
+
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+      padding:18px;
+    }
+    .container{
+      max-width:980px;
+      margin:0 auto;
+      padding:0 16px;
+    }
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:600;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+      gap:14px;
+      margin-top:20px;
+    }
+    .dept{
+      background:var(--card);
+      padding:14px;
+      border-radius:var(--radius);
+      box-shadow:0 6px 16px rgba(12,20,40,0.04);
+    }
+
+    footer{
+      text-align:center;
+      color:var(--muted);
+      padding:26px 0;
+      margin-top:24px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+    <div style="font-weight:800;font-size:20px;">Sunrise Public School</div>
+
+    <nav class="nav-links" style="display:flex;gap:12px;">
+      <a href="index.html">Home</a>
+      <a href="departments.html">Departments</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="admission.html">Admission</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Departments</h1>
+  <p style="color:var(--muted)">We offer a wide range of academic subjects.</p>
+
+  <div class="grid">
+    <div class="dept"><h3>Mathematics</h3><p style="color:var(--muted)">Algebra, Calculus, Geometry.</p></div>
+    <div class="dept"><h3>Science</h3><p style="color:var(--muted)">Physics, Chemistry, Biology labs.</p></div>
+    <div class="dept"><h3>English</h3><p style="color:var(--muted)">Grammar, literature & communication.</p></div>
+    <div class="dept"><h3>Computer Science</h3><p style="color:var(--muted)">Coding fundamentals & IT skills.</p></div>
+    <div class="dept"><h3>Arts & Music</h3><p style="color:var(--muted)">Dance, Art, Vocals & Instruments.</p></div>
+    <div class="dept"><h3>Physical Education</h3><p style="color:var(--muted)">Sports, fitness & health.</p></div>
+  </div>
+</main>
+
+<footer>© 2025 Sunrise Public School</footer>
+
+</body>
+</html>

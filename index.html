@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunrise Public School — Home</title>
+
+  <style>
+    :root{
+      --bg:#f7fbff; 
+      --card:#ffffff; 
+      --accent:#1f6feb; 
+      --accent2:#155ecb;
+      --muted:#5b6b7a;
+      --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, "Segoe UI", Roboto, Arial;
+      background:var(--bg);
+      color:#0b1a2b;
+      line-height:1.45;
+    }
+
+    /* UNIVERSAL HEADER (same for all pages) */
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+      padding:18px;
+    }
+    .container{
+      max-width:980px;
+      margin:0 auto;
+      padding:0 16px;
+    }
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:600;
+      opacity:.95;
+    }
+
+    .hero{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      background:var(--card);
+      padding:20px;
+      margin-top:20px;
+      border-radius:var(--radius);
+      box-shadow:0 6px 18px rgba(12,20,40,0.06);
+    }
+    .stats{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    .stat{background:#fff;padding:12px;border-radius:8px;box-shadow:0 6px 16px rgba(12,20,40,0.06);min-width:120px;text-align:center}
+    .cta{
+      display:inline-block;
+      margin-top:12px;
+      padding:8px 12px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+      margin-top:18px;
+    }
+    .card{
+      background:var(--card);
+      padding:14px;
+      border-radius:var(--radius);
+      box-shadow:0 6px 14px rgba(12,20,40,0.04);
+    }
+
+    footer{
+      color:var(--muted);
+      text-align:center;
+      padding:26px 0;
+      margin-top:24px;
+    }
+
+    @media(max-width:700px){
+      .hero{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div style="font-weight:800;font-size:20px;">Sunrise Public School</div>
+
+      <nav class="nav-links" aria-label="Main navigation" style="display:flex;gap:12px;">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="admission.html">Admission</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div>
+        <h1>Welcome to Sunrise Public School</h1>
+        <p>We provide academic excellence, value-based education, and holistic development.</p>
+        <a class="cta" href="admission.html">Apply for Admission</a>
+
+        <div class="stats">
+          <div class="stat"><strong>800+</strong><div style="color:var(--muted);font-size:13px">Students</div></div>
+          <div class="stat"><strong>40+</strong><div style="color:var(--muted);font-size:13px">Teachers</div></div>
+          <div class="stat"><strong>12</strong><div style="color:var(--muted);font-size:13px">Departments</div></div>
+        </div>
+      </div>
+
+      <div style="background:#fff;padding:16px;border-radius:10px;box-shadow:0 8px 20px rgba(12,20,40,0.06)">
+        <strong>Open</strong>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;">Mon–Fri · 8:00am–3:00pm</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Our Highlights</h2>
+      <div class="grid">
+        <div class="card"><h3>Quality Teaching</h3><p style="color:var(--muted)">Experienced teachers & modern methods.</p></div>
+        <div class="card"><h3>Co-Curricular</h3><p style="color:var(--muted)">Sports, music, arts & more.</p></div>
+        <div class="card"><h3>Safe Campus</h3><p style="color:var(--muted)">Secure & supportive environment.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Latest News</h2>
+      <div class="grid">
+        <div class="card"><strong>Science Fair</strong><p style="color:var(--muted)">Entries open for Grades 6–12.</p></div>
+        <div class="card"><strong>Annual Sports</strong><p style="color:var(--muted)">Sports week starts 12 Dec.</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2025 Sunrise Public School · HTML & CSS Project</footer>
+
+</body>
+</html>

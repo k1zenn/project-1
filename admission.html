@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admission — Sunrise Public School</title>
+
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#fff;
+      --accent:#1f6feb; --accent2:#155ecb;
+      --muted:#5b6b7a; --radius:10px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial;background:var(--bg);color:#0b1a2b}
+
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      padding:18px;
+      color:white;
+    }
+    .container{
+      max-width:760px;
+      margin:0 auto;
+      padding:0 16px;
+    }
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:600;
+    }
+
+    .form-card{
+      background:var(--card);
+      padding:18px;
+      border-radius:var(--radius);
+      margin-top:20px;
+      box-shadow:0 6px 18px rgba(12,20,40,0.06);
+    }
+
+    label{display:block;margin-top:14px;font-weight:600}
+    input,select,textarea{
+      width:100%;
+      padding:10px;
+      border-radius:8px;
+      border:1px solid #dbe7ff;
+      margin-top:6px;
+      font-size:14px;
+    }
+    textarea{height:110px}
+
+    .row{display:flex;gap:12px}
+    .col{flex:1}
+
+    .btn{
+      margin-top:14px;
+      padding:10px 14px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      border:none;
+      border-radius:8px;
+      color:white;
+      font-weight:700;
+      cursor:pointer;
+    }
+
+    footer{
+      text-align:center;
+      color:var(--muted);
+      padding:26px 0;
+      margin-top:24px;
+    }
+
+    @media(max-width:600px){
+      .row{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+    <div style="font-weight:800;font-size:20px;">Sunrise Public School</div>
+
+    <nav class="nav-links" style="display:flex; gap:12px;">
+      <a href="index.html">Home</a>
+      <a href="departments.html">Departments</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="admission.html">Admission</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Admission Form</h1>
+  <p style="color:var(--muted)">Fill out this form to apply for admission.</p>
+
+  <div class="form-card">
+    <form>
+      <label>Student Name</label>
+      <input type="text" placeholder="Full Name" required>
+
+      <div class="row">
+        <div class="col">
+          <label>Grade Applying For</label>
+          <select>
+            <option>Grade 1</option>
+            <option>Grade 2</option>
+            <option>Grade 3</option>
+            <option>Grade 4</option>
+            <option>Grade 5</option>
+            <option>Grade 6</option>
+            <option>Grade 7</option>
+            <option>Grade 8</option>
+            <option>Grade 9</option>
+            <option>Grade 10</option>
+            <option>Grade 11</option>
+            <option>Grade 12</option>
+          </select>
+        </div>
+        <div class="col">
+          <label>Date of Birth</label>
+          <input type="date">
+        </div>
+      </div>
+
+      <label>Parent / Guardian Name</label>
+      <input type="text" placeholder="Parent or Guardian">
+
+      <label>Contact Number</label>
+      <input type="tel" placeholder="+91 XXXXX-XXXXX">
+
+      <label>Notes (Optional)</label>
+      <textarea placeholder="Any special requirements..."></textarea>
+
+      <button class="btn" type="submit">Submit</button>
+    </form>
+  </div>
+</main>
+
+<footer>© 2025 Sunrise Public School</footer>
+
+</body>
+</html>
